@@ -1,0 +1,24 @@
+main { padding: 60px 8%; }
+
+.welcome { margin-bottom: 40px; text-align: center; }
+.welcome h1 { font-size: 40px; }
+.welcome span { color: #e50914; }
+.welcome p { color: #aaa; margin-top: 10px; }
+
+.dashboard-container { display: flex; gap: 25px; flex-wrap: wrap; align-items: center; justify-content: center; }
+
+.dashboard-card {
+    width: 250px;
+    height: 150px;
+    background-color: #222;
+    border: 1px solid #444;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    color: white;
+    font-size: 20px;
+    transition: 0.3s;
+}
+.dashboard-card:hover { background-color: #e50914; transform: translateY(-5px); }
